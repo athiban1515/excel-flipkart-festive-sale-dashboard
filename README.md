@@ -8,6 +8,8 @@ This project uses Microsoft Excel to explore sales and transaction data and pres
 
 The dashboard combines calculated columns, Pivot Tables, charts, KPI cards, and slicers to make the data easier to analyze and explore.
 
+![me]([https://github.com/Daisyliu6/Daisyliu6/blob/master/me.gif](https://github.com/athiban1515/excel-flipkart-festive-sale-dashboard/tree/main/assets/Dashboard_Dynamic_01.gif))
+
 ## Tools & Skills
 
 - Microsoft Excel
