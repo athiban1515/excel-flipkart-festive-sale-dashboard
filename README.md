@@ -10,7 +10,7 @@ The dashboard combines calculated columns, Pivot Tables, charts, KPI cards, and 
 
 ![Project Demo](assets/Dashboard_Dynamic_01.gif)
 
-![Project Demo](assets/Dashboard_Dynamic_02.gif)
+![Project Demo](assets/Excel_Dynamic_Dashboard_02.gif)
 
 ## Tools & Skills
 
