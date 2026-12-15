@@ -56,11 +56,14 @@ excel-flipkart-festive-sale-dashboard/
 ├── README.md
 ├── Dashboard/
 │   └── Flipkart_Festive_Season_Sale_Dashboard.xlsx
-├── Screenshots/
-│   ├── dashboard_overview.png
-│   ├── dashboard_filtered.png
-│   └── pivot_analysis.png
 └── Documentation/
+│    ├── project_overview.md
+│    ├── excel_analysis.md
+│    ├── dashboard_development.md
+│    ├── business_insights.md
+├── assets/
+│   ├── dahboard_01.gif
+│   ├── dashboard_02.gif
 ```
 
 ## How to Use
